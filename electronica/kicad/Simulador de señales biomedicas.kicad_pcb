@@ -6961,18 +6961,6 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "UDD IBB224S-1 - PROYECTO 05\n		 B.G - J.T.R.R "
-		(at 113.5 47 0)
-		(layer "F.SilkS")
-		(uuid "2fdb4fd5-a7df-4fe8-8b1c-e60ca581d88e")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify left bottom)
-		)
-	)
 	(gr_text "RA"
 		(at 130 49 0)
 		(layer "F.SilkS")
@@ -7025,6 +7013,18 @@
 		(at 147 140.5 0)
 		(layer "F.SilkS")
 		(uuid "4f9f3664-0e76-49e4-9730-73d0d34ce78e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "UDD IBB224S-1 - PROYECTO 05\n		 B.G - J.T.R.R \n		   Grupo 13"
+		(at 157.5 45.5 0)
+		(layer "F.SilkS")
+		(uuid "2fdb4fd5-a7df-4fe8-8b1c-e60ca581d88e")
 		(effects
 			(font
 				(size 1 1)
