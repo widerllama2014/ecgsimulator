@@ -26,8 +26,8 @@ Professors: Alejandro Rebolledo and Wladimir Araya. Teaching assistant: Nicolas 
 
 - **Presented version:** the last commit of the `main` branch, running on the **PCB v2**
   board (milled in the lab and fixed by hand to match the v3 design).
-- **Part I** (proposal and requirements) and **Part II** (electronic design and PCB):
-  delivered, see `docs/informes/`.
+- **Reports** in `docs/informes/`: the Part I report (proposal and requirements) and
+  the final report, which also covers Part II (electronic design and PCB).
 - **Works:** tested on a breadboard with an oscilloscope: the four rhythms (40, 60, 120
   and 180 bpm), the 1 mV calibration pulse, the vector-mode scenarios and WiFi control.
   Results are in the final report.
@@ -64,11 +64,11 @@ The PC tools in `software/` are optional.
 
 **Main files:**
 
-- **Schematic:** [KiCad](electronica/kicad/Proyecto%20de%20prueba.kicad_sch) ·
-  [PDF](electronica/outputs/Esquematicopdf.pdf) · [PNG](electronica/outputs/imagenes/Esquematico.png)
-- **PCB:** [KiCad](electronica/kicad/Proyecto%20de%20prueba.kicad_pcb) ·
-  [PDF](electronica/outputs/PCBpdf.pdf) · [PNG](electronica/outputs/imagenes/PCB.png) ·
-  [3D (STEP)](electronica/outputs/ECG.step)
+- **Schematic:** [KiCad](electronica/kicad/Simulador%20de%20se%C3%B1ales%20biomedicas.kicad_sch) ·
+  [PDF](electronica/outputs/Esquematico.pdf) · [PNG](electronica/outputs/Esquematico.png)
+- **PCB:** [KiCad](electronica/kicad/Simulador%20de%20se%C3%B1ales%20biomedicas.kicad_pcb) ·
+  [PDF](electronica/outputs/PCB.pdf) · [PNG](electronica/outputs/PCB.png) ·
+  [3D (STEP)](electronica/outputs/ECG.step) · 3D renders: [front](electronica/outputs/Simulador%20de%20se%C3%B1ales%20biomedicas%20FRONT3D.png), [back](electronica/outputs/Simulador%20de%20se%C3%B1ales%20biomedicas%20BACK3D.png)
 - **Firmware:** [simulador_ecg_2canales.ino](firmware/simulador_ecg_2canales/simulador_ecg_2canales.ino) ·
   [simulador_ecg_wifi.ino](firmware/simulador_ecg_wifi/simulador_ecg_wifi.ino)
 - **Software:** [vector_ecg.py](software/vector_ecg.py) ·
@@ -141,7 +141,7 @@ battery-powered oscilloscope.
 
 ## PCB
 
-- KiCad 10 project: `electronica/kicad/Proyecto de prueba.kicad_pro`. The design files
+- KiCad 10 project: `electronica/kicad/Simulador de señales biomedicas.kicad_pro`. The design files
   are **v3**, the final version.
 - 90 × 130 mm, single-sided, all tracks on **B.Cu** (no vias), designed for the lab CNC
   with 0.8 mm minimum track width and 0.8 mm clearance.
@@ -164,12 +164,13 @@ battery-powered oscilloscope.
 
 | Fabrication file | Content |
 |---|---|
-| [`electronica/outputs/GERBER.zip`](electronica/outputs/GERBER.zip) | Gerbers (B.Cu, F.Cu, Edge.Cuts, F.Silkscreen) and drill files (PTH, NPTH) |
+| [`electronica/outputs/GERBER.zip`](electronica/outputs/GERBER.zip) | Gerbers (B.Cu, F.Cu, Edge.Cuts, F.Silkscreen) and drill files (PTH, NPTH), compressed |
 | [`electronica/outputs/MATERIALES_ECG.csv`](electronica/outputs/MATERIALES_ECG.csv) | Bill of materials (BOM) |
 | [`electronica/outputs/ECG.step`](electronica/outputs/ECG.step) | 3D model of the assembled board |
-| [`electronica/outputs/Esquematicopdf.pdf`](electronica/outputs/Esquematicopdf.pdf) | Schematic (PDF) |
-| [`electronica/outputs/PCBpdf.pdf`](electronica/outputs/PCBpdf.pdf) | PCB views (PDF) |
-| [`electronica/outputs/imagenes/`](electronica/outputs/imagenes) | Schematic and PCB (PNG), 3D renders (front and back) |
+| [`electronica/outputs/Esquematico.pdf`](electronica/outputs/Esquematico.pdf) | Schematic (PDF) |
+| [`electronica/outputs/PCB.pdf`](electronica/outputs/PCB.pdf) | PCB views (PDF) |
+| [`Esquematico.png`](electronica/outputs/Esquematico.png), [`PCB.png`](electronica/outputs/PCB.png) | Schematic and PCB (PNG) |
+| [`FRONT3D.png`](electronica/outputs/Simulador%20de%20se%C3%B1ales%20biomedicas%20FRONT3D.png), [`BACK3D.png`](electronica/outputs/Simulador%20de%20se%C3%B1ales%20biomedicas%20BACK3D.png) | 3D renders (front and back) |
 
 ## Firmware (Arduino IDE)
 
@@ -265,12 +266,11 @@ LA, LL and RL) and run the simulator from its battery.
 ├── docs/
 │   ├── bitacora.md             Development log
 │   ├── datasheets/             Component datasheets
-│   └── informes/               Reports: Part I, Part II and final report (PDF)
+│   └── informes/               Reports: Part I and final report (PDF)
 ├── electronica/
 │   ├── kicad/                  KiCad project (.kicad_pro, .kicad_sch, .kicad_pcb)
 │   ├── libraries/              Custom symbols, footprints and 3D models
-│   └── outputs/                BOM (CSV), STEP, Gerber + drill (.zip), schematic and PCB (PDF)
-│       └── imagenes/           Schematic and PCB (PNG), 3D renders
+│   └── outputs/                BOM (CSV), STEP, Gerber + drill (.zip), schematic and PCB (PDF, PNG), 3D renders
 ├── firmware/                   ESP32-CAM sketches (current and previous versions)
 └── software/                   PC tools: vector viewer and virtual bench
 ```
