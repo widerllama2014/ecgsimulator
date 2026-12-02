@@ -11,7 +11,7 @@
   Placa en el Arduino IDE: "ESP32S3 Dev Module" (paquete esp32 versión 3.x)
 */
 
-const int PIN_PWM = 4;
+const int PIN_PWM = 13;
 
 // El código prueba estas combinaciones en orden y usa la primera que el ESP32 acepte.
 // En nuestra ESP32-S3 el reloj del PWM es de 40 MHz: queda en 39 062 Hz (39 062 x 1024 = 40 MHz).

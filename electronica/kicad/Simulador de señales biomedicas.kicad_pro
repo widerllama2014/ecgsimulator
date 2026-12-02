@@ -78,23 +78,11 @@
       ],
       "drc_exclusions": [
         [
-          "clearance|180125000|82500000|6f5e9fad-8a07-4a95-a987-c0a68c3808b8|4eb46737-537d-4eb5-b5be-ab8856df74e2",
-          ""
-        ],
-        [
-          "clearance|180640000|93500000|30a2b005-1d96-4c25-9cc2-d72182233872|3cd7747a-824d-4ae2-b7e9-2225734f1ddc",
-          ""
-        ],
-        [
           "missing_courtyard|106000000|157250000|e304e992-3348-4257-a1b9-6e5e74dfa6d7|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
           "missing_courtyard|172459250|144994350|efe5434e-b95b-4365-9324-7c8dec7991f0|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "unconnected_items|177049250|133564350|F.Cu|4|77fa28fb-7fab-4d2e-bc77-f517f5850ab4|284261ca-34de-4f22-9970-8d0e9c1c5e90",
           ""
         ]
       ],
@@ -583,7 +571,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "../outputs/Gerber/",
+      "plot": "../outputs/GERBER/",
       "specctra_dsn": "",
       "step": "../outputs/ECG.step",
       "vrml": ""
